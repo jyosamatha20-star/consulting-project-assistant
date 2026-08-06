@@ -1,0 +1,5 @@
+task_id,task_name,assigned_to,baseline_start,baseline_end,status
+T101,Database Migration,Alex Johnson,2026-08-01,2026-08-10,In Progress
+T102,API Development,Priya Sharma,2026-08-05,2026-08-15,In Progress
+T103,UI/UX Dashboard Redesign,Sam Lee,2026-08-10,2026-08-20,Not Started
+T104,Security Audit & Compliance,Alex Johnson,2026-08-12,2026-08-22,Not Started

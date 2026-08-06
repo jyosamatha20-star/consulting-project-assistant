@@ -1,0 +1,7 @@
+Project Status Sync - August 6, 2026
+
+Alex: Hi team, regarding the Database Migration (T101), we hit a critical blocker with schema compatibility. We are delayed by at least 3 days. I will need until August 13 to resolve this.
+Priya: For API Development (T102), everything is running smoothly. I will deliver the initial endpoints by August 12 ahead of schedule.
+Alex: Also, the client asked if we can add a custom export to PDF feature in the dashboard.
+Sam: That sounds out of scope for T103. We need to raise a scope change request before committing to PDF exports.
+Alex: Agreed. Action item for me: draft a change request document for client PDF export by August 8.
